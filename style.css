@@ -1,0 +1,29 @@
+* {
+  font-family: "Fira Mono", "Consolas", "Liberation Mono", "Menlo", "Monaco", monospace !important;
+}
+div, iframe, body {
+  margin: 0;
+  padding: 0;
+}
+a {
+  color: blue;
+  margin-right: 0.5em;
+}
+input {
+  width: 100%;
+}
+span, b, u, s, small {
+  margin: 0;
+  padding: 0;
+}
+.h0 {
+  color: white;
+  background-color: black;
+}
+body>div:first-of-type {
+  position: fixed;
+  top: 0;
+}
+body>div:last-of-type {
+  margin-top: 50px;
+}
